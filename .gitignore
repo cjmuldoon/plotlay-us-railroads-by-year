@@ -1,0 +1,4 @@
+__pycache__/
+src/
+out/
+.DS_Store

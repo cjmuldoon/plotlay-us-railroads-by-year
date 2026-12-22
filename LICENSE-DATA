@@ -1,0 +1,8 @@
+data/: free to use for any purpose with this credit, which the railroads of 1826 to 1911 ask for:
+  Jeremy Atack, "Historical Geographic Information Systems (GIS) database of U.S. Railroads for 1826 to 1911" (August 2015).
+The other sources are in the public domain or under Creative Commons Zero 1.0
+(https://creativecommons.org/publicdomain/zero/1.0/legalcode): OpenHistoricalMap, Iowa DOT, Kentucky Transportation Cabinet,
+the Federal Railroad Administration and the U.S. Census Bureau. What this repository adds is shared under CC0 1.0.
+
+visuals/map-*.jpg are drawn over a base map of OpenStreetMap data, (c) OpenStreetMap contributors, Open Database License 1.0
+(https://opendatacommons.org/licenses/odbl/1-0/).
