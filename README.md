@@ -1,6 +1,6 @@
 # US railroads, opened and closed, year by year
 
-Railroad lines of the contiguous United States from 1826 to today, each with the year it opened and the last year it was in use, played through the years on one dark map: a line lights up as it opens and stays as an ember once closed. **Live version, with the video:** [getplotlay.com/showcase/us-railroads-by-year](https://www.getplotlay.com/showcase/us-railroads-by-year/)
+Railroad lines of the contiguous United States from 1826 to today, each with the years it opened and was last in use, or the two records they fall between, played through the years on one dark map: a line lights up as it opens and stays as an ember once closed. **Live version, with the video:** [getplotlay.com/showcase/us-railroads-by-year](https://www.getplotlay.com/showcase/us-railroads-by-year/)
 
 ![US railroads today: lines in use in gold, closed lines in red](visuals/map-hero.jpg)
 
